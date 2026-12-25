@@ -1,0 +1,7 @@
+Dockerfile
+.dockerignore
+*.md
+*.test
+*.out
+api
+bin

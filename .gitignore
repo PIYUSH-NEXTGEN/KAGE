@@ -1,0 +1,23 @@
+# Docs are ignored for now. Whether docs/ should be tracked is an open
+# question; see docs/IMPLEMENTATION_PLAN.md and docs/DECISIONS.md.
+docs
+
+# Environment files (never commit real secrets)
+.env
+.env.*
+!.env.example
+
+# Dependencies and build output
+node_modules/
+dist/
+coverage/
+*.log
+
+# Go build output
+backend/go-api/api
+backend/go-api/bin/
+
+# Editors and OS files
+.DS_Store
+.idea/
+.vscode/
